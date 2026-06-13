@@ -1,0 +1,304 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#00050d;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+header{
+    height:70px;
+    background:#0f171e;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 60px;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:32px;
+    font-weight:700;
+    text-transform:lowercase;
+}
+
+nav{
+    display:flex;
+    gap:35px;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#1a98ff;
+}
+
+.nav-icons{
+    display:flex;
+    align-items:center;
+    gap:25px;
+    font-size:18px;
+}
+
+.nav-icons i{
+    cursor:pointer;
+    transition:.3s;
+}
+
+.nav-icons i:hover{
+    color:#1a98ff;
+}
+
+.language{
+    display:flex;
+    gap:8px;
+    align-items:center;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.join-btn{
+    background:#1a98ff;
+    color:#fff;
+    border:none;
+    padding:12px 22px;
+    border-radius:8px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.join-btn:hover{
+    background:#0d84e8;
+    transform:translateY(-2px);
+}
+
+/* HERO */
+
+.hero{
+    min-height:80vh;
+    display:flex;
+}
+
+.hero-content{
+    flex:1;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding:80px;
+}
+
+.hero-content h1{
+    font-size:56px;
+    font-weight:700;
+    line-height:1.1;
+    margin-bottom:25px;
+}
+
+.hero-content p{
+    font-size:21px;
+    line-height:1.5;
+    margin-bottom:35px;
+    max-width:600px;
+}
+
+.hero-content button{
+    width:max-content;
+    background:#fff;
+    color:#000;
+    border:none;
+    padding:16px 28px;
+    border-radius:6px;
+    font-size:18px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.hero-content button:hover{
+    background:#e6e6e6;
+    transform:translateY(-2px);
+}
+
+.hero-image{
+    flex:1;
+}
+
+.hero-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+}
+
+/* SUBSCRIPTIONS */
+
+.subscriptions{
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px;
+    gap:70px;
+    background:#00050d;
+}
+
+.subs-text{
+    flex:1;
+}
+
+.subs-text h2{
+    font-size:60px;
+    font-weight:700;
+    line-height:1.1;
+    letter-spacing:-1px;
+    margin-bottom:35px;
+}
+
+.subs-text p{
+    font-size:18px;
+    line-height:1.6;
+    max-width:650px;
+}
+
+.subs-grid{
+    flex:1;
+    max-width:720px;
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:14px;
+}
+
+.box{
+    border-radius:12px;
+    overflow:hidden;
+    transition:.3s ease;
+    cursor:pointer;
+}
+
+.box img{
+    width:100%;
+    display:block;
+}
+
+.box:hover{
+    transform:scale(1.05);
+    box-shadow:0 10px 25px rgba(0,0,0,.45);
+}
+
+/* FOOTER */
+
+footer{
+    background:#1b1b1b;
+    text-align:center;
+    padding:40px 20px;
+}
+
+footer h2{
+    margin-bottom:15px;
+    font-size:32px;
+}
+
+.footer-links{
+    margin-bottom:15px;
+}
+
+.footer-links a{
+    color:#79b8ff;
+    text-decoration:none;
+    margin:0 12px;
+    transition:.3s;
+}
+
+.footer-links a:hover{
+    color:#ffffff;
+}
+
+footer p{
+    color:#999;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+    .hero,
+    .subscriptions{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-content{
+        padding:50px 30px;
+        align-items:center;
+    }
+
+    .hero-content h1{
+        font-size:42px;
+    }
+
+    .subs-text h2{
+        font-size:42px;
+    }
+
+    .subs-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    header{
+        flex-direction:column;
+        height:auto;
+        padding:20px;
+        gap:15px;
+    }
+
+    nav{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+}
+
+@media(max-width:600px){
+
+    .subs-grid{
+        grid-template-columns:1fr;
+    }
+
+    .hero-content h1,
+    .subs-text h2{
+        font-size:32px;
+    }
+
+    .hero-content p{
+        font-size:18px;
+    }
+
+    .hero-content{
+        padding:40px 20px;
+    }
+
+    nav{
+        gap:15px;
+    }
+
+    .nav-icons{
+        gap:15px;
+    }
+}
